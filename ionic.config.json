@@ -1,0 +1,7 @@
+{
+  "name": "gestor-panoramas",
+  "integrations": {
+    "capacitor": {}
+  },
+  "type": "react-vite"
+}
