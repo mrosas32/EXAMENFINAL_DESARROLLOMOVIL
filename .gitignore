@@ -29,3 +29,10 @@ yarn-error.log*
 
 # Optional eslint cache
 .eslintcache
+
+
+node_modules/
+dist/
+www/
+.sourcemaps/
+.DS_Store

@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "318728615472",
+    "project_id": "gestor-panoramas",
+    "storage_bucket": "gestor-panoramas.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:318728615472:android:10edf8a7dc582c464bdff5",
+        "android_client_info": {
+          "package_name": "io.ionic.starter"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAguq4Ow9OiXRhCUgbVcZ9u6zq3xQtVUdE"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
